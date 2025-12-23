@@ -21,10 +21,4 @@ Design dirigido à domínio
 - Entidades
 - Casos de uso
 
-<!--START_SECTION:footer-->
 
-<br />
-<br />
-
-
-<!--END_SECTION:footer-->
